@@ -113,7 +113,7 @@ const Contact = () => {
             </div>
 
             <a
-              href="/KrishaMaharjan.pdf"
+              href="/KrishaMaharjan_CV.pdf"
               download
               className="inline-flex items-center gap-2 text-sm text-paper/70 hover:text-accent transition-colors"
             >
